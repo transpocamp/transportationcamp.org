@@ -7,14 +7,26 @@
                 {{ event.title }}
                 <span class="event-subtitle">{{ event.subtitle }}</span>
             </div>
-            <div class="event-full-date">{{ event.date | date: "%B %e"}}</div>
+            <div class="event-full-date">
+                {% if event.date_override %}
+                {{ event.date_override }}
+                {% else %}
+                {{ event.date | date: "%B %e"}}
+                {% endif %}
+            </div>
         </a>
         {% else %}
         <div class="event-full-name">
             {{ event.title }}
             <span class="event-subtitle">{{ event.subtitle }}</span>
         </div>
-        <div class="event-full-date">{{ event.date | date: "%B %e"}}</div>
+        <div class="event-full-date">
+            {% if event.date_override %}
+            {{ event.date_override }}
+            {% else %}
+            {{ event.date | date: "%B %e"}}
+            {% endif %}
+        </div>
         {% endif %}
         <div class="event-full-links">
             {% if event.url %}

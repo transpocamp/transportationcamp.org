@@ -6,7 +6,13 @@
                 <span class="event-title">{{ event.title }}</span>
                 <span class="event-subtitle">{{ event.subtitle }}</span>
             </div>
-            <div class="event-date">{{ event.date | date: "%B %e"}}</div>
+            <div class="event-date">
+                {% if event.date_override %}
+                {{ event.date_override }}
+                {% else %}
+                {{ event.date | date: "%B %e"}}
+                {% endif %}
+            </div>
         </div>
         <a class="event-button" href="{{ event.url | absolute_url }}">Details</a>
     </div>
