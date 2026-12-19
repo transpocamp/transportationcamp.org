@@ -704,3 +704,32 @@
   url: https://www.mobilify.org/tcamppgh
   register_url: https://www.zeffy.com/en-US/ticketing/tcamppgh--2026
   background_img: pittsburgh-bus-bike-bridge.jpg
+
+- title: DC
+  year: 2027
+  date: 2027-01-09 23:59:59
+  url: https://t4america.org/transportation-camp/
+  register_url: https://smartgrowthamerica.salsalabs.org/27transportationcampdc/index.html
+  background_img: dc-2027.jpg
+
+- title: PHL
+  year: 2027
+  date: 2027-03-01 23:59:59
+  date_override: March/April
+  subtitle: Date TBA
+  background_img: philly-2027.jpg
+
+- title: BaltWash
+  subtitle: Summer Gathering
+  year: 2027
+  date: 2027-05-01 23:59:59
+  date_override: Late Spring
+  subtitle: Conceptual Planning Underway!
+  background_img: baltwash-2027.jpg
+
+- title: New England
+  year: 2027
+  date: 2027-10-01 23:59:59
+  date_override: Autumn
+  subtitle: Date TBA
+  background_img: ne-2027.jpg
